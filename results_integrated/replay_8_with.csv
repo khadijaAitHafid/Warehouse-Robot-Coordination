@@ -1,0 +1,6 @@
+method,robots,seed,train_seed,layout,arrival_rate,dynamic,steps,offered,delivered,throughput,fulfillment_rate,remaining,conflict_rate,invalid_rate,energy_proxy,moves_per_delivery,deadlock_events,deadlock_episode,deadlock_step_rate,stall_episode,average_delivery_time,dynamic_activations,decision_ms_per_step,wall_seconds,shield_interventions,shield_invalid,shield_conflicts,cbs_success,cbs_failed,cbs_cache_reuse,cbs_time_limits,cbs_node_limits,cbs_budget,cbs_node_cap
+ctde,8,1000,42,standard,0.15,1,160,28,18,0.1125,0.6428571428571429,10,0.0,0.0,769,42.72222222222222,0,0,0.0,0,60.05555555555556,13,0.6255601501834462,0.1709315400075866,160,0,160,,,,,,,
+ctde,8,1001,42,standard,0.15,1,160,40,24,0.15,0.6,16,0.0,0.0,896,37.333333333333336,0,0,0.0,0,54.458333333333336,8,0.6023318251209275,0.16783760901307687,241,0,241,,,,,,,
+ctde,8,1002,42,standard,0.15,1,160,39,26,0.1625,0.6666666666666666,13,0.0,0.0,992,38.15384615384615,0,0,0.0,0,52.84615384615385,9,0.5921511007727531,0.16624140199564863,129,0,129,,,,,,,
+ctde,8,1003,42,standard,0.15,1,160,35,22,0.1375,0.6285714285714286,13,0.0,0.0,886,40.27272727272727,0,0,0.0,0,59.77272727272727,13,0.6035067487573542,0.16752793100022245,189,0,189,,,,,,,
+ctde,8,1004,42,standard,0.15,1,160,30,26,0.1625,0.8666666666666667,4,0.0,0.0,898,34.53846153846154,0,0,0.0,0,51.0,12,0.6094961561757373,0.16949565200775396,142,0,142,,,,,,,
